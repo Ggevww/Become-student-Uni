@@ -1,0 +1,32 @@
+# Ignore everything
+*
+
+# But not this folder
+!/becomeStudent1/
+
+# And not files inside it
+!/becomeStudent1/**
+
+# Python ignores
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+.env
+venv/
+.env/
+build/
+dist/
+
+# IntelliJ IDEA / JetBrains project files
+.idea/
+*.iml
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
